@@ -3,7 +3,7 @@
   "ModName": "Hardcore Story Battles",
   "ModAuthor": "Zodiark",
   "ModVersion": "0.5.0",
-  "ModDescription": "Template for a Reloaded Mod Configuration",
+  "ModDescription": "Story battle enemy levels scale ahead of you, wield level-appropriate gear, and every enemy has every job unlocked at Job Level 8. Arithmetician is inaccessible for you. Additionally, rare equipment is redistributed into enemy level lists.",
   "ModDll": "",
   "ModIcon": "preview.png",
   "ModR2RManagedDll32": "",
@@ -31,6 +31,37 @@
       "RepositoryName": "Hardcore-Story-Battles",
       "UseReleaseTag": true,
       "AssetFileName": "fftivc.gameplay.hardcorestory.zip"
+    },
+    "GitHubDependencies": {
+      "IdToConfigMap": {
+        "fftivc.utility.modloader": {
+          "Config": {
+            "UserName": "Nenkai",
+            "RepositoryName": "fftivc.utility.modloader",
+            "UseReleaseTag": true,
+            "AssetFileName": "Mod.zip"
+          },
+          "ReleaseMetadataName": "fftivc.utility.modloader.ReleaseMetadata.json"
+        },
+        "Reloaded.Memory.SigScan.ReloadedII": {
+          "Config": {
+            "UserName": "Reloaded-Project",
+            "RepositoryName": "Reloaded.Memory.SigScan",
+            "UseReleaseTag": false,
+            "AssetFileName": "Mod.zip"
+          },
+          "ReleaseMetadataName": "Reloaded.Memory.SigScan.ReloadedII.ReleaseMetadata.json"
+        },
+        "reloaded.sharedlib.hooks": {
+          "Config": {
+            "UserName": "Sewer56",
+            "RepositoryName": "Reloaded.SharedLib.Hooks.ReloadedII",
+            "UseReleaseTag": true,
+            "AssetFileName": "reloaded.sharedlib.hooks.zip"
+          },
+          "ReleaseMetadataName": "Sewer56.Update.ReleaseMetadata.json"
+        }
+      }
     }
   },
   "IsUniversalMod": false,
@@ -41,5 +72,5 @@
   "SupportedAppId": [
     "fft_enhanced.exe"
   ],
-  "ProjectUrl": ""
+  "ProjectUrl": "https://github.com/Zodi-ark/Hardcore-Story-Battles"
 }
